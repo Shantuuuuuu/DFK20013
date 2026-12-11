@@ -1,0 +1,31 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: NISHANT SINGH | DIT2C
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  | Got nice colors, padding & button  | btn, btn-primary, btn-outline-secondary, btn-success
+         | look instead of plain browser style|
+Card     | Became a neat box with shadow,     | card, shadow-sm, card-img-top, card-body, card-title, card-text, btn, btn-primary
+         | spacing & nice button              |
+Table    | Got spacing, striped rows, hover   | table-responsive, table, table-striped, table-hover
+         | effect & scroll on small screens   |
+Grid     | Split into columns that adjust by  | row, g-3, col-12, col-md-6, col-lg-3, h-100, p-3, border, rounded-3, bg-body-tertiary
+         | screen size with gaps & borders    |
+Navbar   | Became a blue menu bar with brand  | navbar, navbar-expand-lg, bg-primary, rounded, container-fluid, navbar-brand, navbar-toggler, collapse, navbar-collapse, navbar-nav, nav-item, nav-link
+         | & mobile toggle button             |
+Alert    | Turned into a yellow notice box    | alert, alert-warning, alert-dismissible, fade, show, btn-close
+         | with an X button to close it       |
+Modal    | Became a button that opens a real  | btn, btn-primary, modal, fade, modal-dialog, modal-dialog-centered, modal-content, modal-header, modal-body, modal-footer, btn-secondary
+         | pop-up box in the middle           |
+
+At phone width (375 px):
+- Plain blocks     : Basic default look, unstyled links/buttons, no responsive grid, and pop-up/menu don't work properly.
+- Bootstrap blocks : Fits nicely, stacks into 1 column cleanly, table can scroll horizontally, and menu collapses into a toggle button.
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Navbar (menu toggle), Alert (close button), and Modal (open/close pop-up).
+
+Which classes made the biggest difference, and why?
+- row, col-12, col-md-6, col-lg-3 (and g-3) because they make the layout responsive across phone, tablet, and desktop easily.
+
+One situation where Bootstrap might not be the best choice:
+- When a project needs a very unique, custom design and overriding Bootstrap's default look takes too much work.
